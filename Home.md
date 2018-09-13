@@ -1,1 +1,1 @@
-Welcome to the bitcoingreen wiki!
+== Welcome to the Bitcoin Green Wiki ==
